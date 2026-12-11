@@ -9,6 +9,34 @@ Every LiteRec version — what was added, fixed and changed. Newest first.
 
 ---
 
+## 2.0 — 12 ديسمبر 2026
+
+> **English:** LiteRec was rebuilt from scratch in Rust and now comes with **Montaj**, a free video editor, in the same download. Record, then send it to Montaj in one click: screen, camera bubble (with its moves), mic and computer sound land on their own tracks, in sync. A LiteRec panel next to Montaj does the editing chores: cut silences for free, AI auto-cut, subtitles on your Mac, translation, punch-in zoom, colour and LUTs, overlay effects, music and sound effects, and your Brand Kit (intro, outro, logo, music). Pause / resume while recording (⌃⌥P). Needs macOS 26 (Tahoe) and an Apple Silicon Mac (M1 or newer).
+
+### اتغيّر
+- **LiteRec اتكتب من الأول بـ Rust:** نفس الشكل ونفس اللوحة فوق جنب الساعة، بس أخف وأسرع.
+- **المونتاج بقى في Montaj:** برنامج مونتاج مجاني جاي مع LiteRec في نفس الملف. المحرر القديم اللي كان جوه LiteRec (اللي كان هيبقى 1.7) اتشال، والقص والمونتاج كله بقى في Montaj.
+- **محتاج macOS 26 (Tahoe) وماك Apple Silicon** (M1 أو أحدث). الماكات القديمة (Intel) تفضل على 1.6.
+
+### اتضاف
+- **ابعته لـ Montaj:** بعد التسجيل دوسة واحدة: الشاشة على V1، الكاميرا فقاعة على V2 بمكانها وحجمها وحركتها وإنت بتسجل، المايك على A1 وصوت الجهاز على A2 — كلهم متزامنين.
+- **لوحة LiteRec جنب Montaj** فيها تابات:
+  - **قص:** شيل السكوت ببلاش (من صوت المايك)، أو «علّم بس» عشان تراجع الأول، وقص تلقائي بالذكاء الاصطناعي بدوسة (محتاج مفتاح Gemini بتاعك).
+  - **ترجمة:** ترجمة تلقائية على جهازك من غير نت (عربي مصري، فصحى، إنجليزي) بتمشي مع القص، وترجمة للغة تانية.
+  - **انتقالات وزووم:** تقريب على الوش (Punch-in) بين الحتت.
+  - **ألوان:** ألوان جاهزة، وملفات LUT من فولدرك، وتحكم سريع (إضاءة، تباين، تشبع...).
+  - **مؤثرات ومزيكا:** من فولدراتك إنت — Overlays فوق الفيديو، ومزيكا تحت الكلام بتوطى لوحدها، ومؤثرات صوت على القطعات.
+  - **Brand Kit:** المقدمة والنهاية واللوجو والمزيكا والـ Overlays بتتحط لوحدها.
+  - **جهّز الفيديو:** دوسة واحدة = سكوت + اقتراحات قص + Brand Kit + ترجمة.
+- **فيديو من برّه:** تفتح أي فيديو عندك في Montaj بنفس اللوحة.
+- **إيقاف مؤقت وتكملة** وإنت بتسجل (⌃⌥P).
+- الاختصارات مكتوب جنبها اسم الزراير بتاعة كيبورد ويندوز كمان، و«افتح مع تشغيل الماك» من الإعدادات.
+
+### اتصلح
+- وقف التسجيل بيستنى لحد ما ملف الشاشة يتقفل فعلاً، فالفيديو ما بيتقطعش من الآخر.
+
+---
+
 ## 1.6 — 11 نوفمبر 2026
 
 > **English:** your keyboard's screenshot key (e.g. Logitech F7) can open LiteRec's screenshot tool; clicking a window now captures that window alone.
